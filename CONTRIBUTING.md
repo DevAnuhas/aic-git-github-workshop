@@ -28,15 +28,15 @@ Replace `01` with the assigned pair number.
 
 - Target `main`.
 - Use one focused commit unless conflict resolution creates a second commit.
-- Title format: `Pair 01 Crew A - Task 1`.
+- Title format: `Pair 01 Group A - Task 1`.
 - In the description, state what changed, which file changed, and how it was checked.
-- Request review from the paired crew.
+- Request review from the paired group.
 - Inspect the **Files changed** tab before approving.
 - Delete the remote branch after merging.
 
 ## Merge order for Task 2
 
-- Odd pairs: Crew A merges first; Crew B resolves the conflict.
-- Even pairs: Crew B merges first; Crew A resolves the conflict.
+- Odd pairs: Group A merges first; Group B resolves the conflict.
+- Even pairs: Group B merges first; Group A resolves the conflict.
 
-The conflict must be resolved by keeping both crews' requirements in one clear release-status sentence.
+The conflict must be resolved by keeping both groups' requirements in one clear release-status sentence.

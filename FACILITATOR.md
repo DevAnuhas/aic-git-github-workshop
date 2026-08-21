@@ -11,17 +11,17 @@
    - Do not dismiss approvals after new commits.
    - Disable force pushes and branch deletion.
 4. Enable **merge commits** and disable squash/rebase choices for the session.
-5. Add an annotated tag named `workshop-start` to the prepared commit.
+5. Add an annotated tag named `workshop-ready` to the prepared commit.
 6. Test a public clone on one clean Windows lab computer.
 7. Run `powershell -ExecutionPolicy Bypass -File scripts/preflight.ps1`.
 
-## Activity control
+## Activity steps
 
 - Task 1 is complete only when both paired PRs merge.
 - Release Task 2 verbally after checking both PRs.
-- Odd pairs merge Crew A's Task 2 PR first; even pairs merge Crew B's first.
+- Odd pairs merge Group A's Task 2 PR first; even pairs merge Group B's first.
 - Move both paired groups to the blocked PR workstation for conflict resolution.
-- The reviewing crew must verify that the final sentence preserves both requirements.
+- The reviewing group must verify that the final sentence keeps both requirements.
 
 On the blocked branch, use an explicit merge pull so a fresh Git installation does not stop at the divergent-branch preference prompt:
 
@@ -42,6 +42,6 @@ git pull --no-rebase origin main
 - Rejected push: confirm the student is on the nominated collaborator account and pushing the assigned branch.
 - Dirty start for Task 2: finish or stash Task 1 work before switching.
 - Accidental edit on `main`: create the assigned branch immediately; the uncommitted edit follows to the new branch.
-- Broken pair directory: compare against another pair directory or the `workshop-start` tag.
+- Broken pair directory: compare against another pair directory or the `workshop-ready` tag.
 
 Never repair a student machine with `git reset --hard` during the workshop.
