@@ -1,0 +1,17 @@
+:root {
+  --ink: #17212b;
+  --paper: #f5f7fa;
+  --accent: #f05a28;
+  --accent-soft: #ffe2d6;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: var(--ink); background: var(--paper); }
+.hero { padding: 4rem 8vw 3rem; background: var(--ink); color: white; }
+.pair-label { color: var(--accent); font-weight: 700; }
+h1 { margin: 0.25rem 0; font-size: clamp(2.5rem, 7vw, 5rem); }
+#hero-copy { max-width: 42rem; font-size: 1.25rem; }
+#release-status { display: inline-block; padding: 0.6rem 0.9rem; background: var(--accent); color: white; font-weight: 700; }
+.events { padding: 3rem 8vw; }
+.event-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+.event-card { padding: 1.25rem; background: white; border: 2px solid var(--accent-soft); }
