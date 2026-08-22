@@ -1,8 +1,8 @@
 :root {
 	--ink: #17212b;
 	--paper: #f5f7fa;
-	--accent: #f05a28;
-	--accent-soft: #ffe2d6;
+	--accent: #00c2a8;
+	--accent-soft: #c9fff7;
 }
 * {
 	box-sizing: border-box;
@@ -49,4 +49,6 @@ h1 {
 	padding: 1.25rem;
 	background: white;
 	border: 2px solid var(--accent-soft);
+	border-radius: 14px;
+	box-shadow: 0 12px 30px rgba(23, 33, 43, 0.10);
 }
